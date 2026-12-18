@@ -1,4 +1,4 @@
-import Nav from '@/components/Nav';
+﻿import Nav from '@/components/Nav';
 import ScrollReveal from '@/components/ScrollReveal';
 import {
   Logo,
@@ -166,7 +166,7 @@ function HudMock() {
             <span />
           </div>
           <div className="hud-title">
-            Aryes Client <span>· Minecraft Java</span>
+            Aryes Client <span>• Minecraft Java</span>
           </div>
           <div className="hud-status">
             <span className="pulse-dot" /> Em partida
@@ -251,7 +251,7 @@ function HudMock() {
             <span className="dot-green" /> Licença ativa
           </div>
           <div className="hud-foot-item">
-            Key <code>ARY-••••-••••-••••</code>
+            Key <code>ARY-****-****-****</code>
           </div>
           <div className="hud-foot-item hud-foot-extra">30 dias de acesso</div>
         </div>
@@ -291,7 +291,7 @@ export default function Home() {
             <div className="hero-copy">
               <span className="eyebrow">
                 <span className="eyebrow-dot" />
-                Minecraft Java Edition · PvP Client
+                Minecraft Java Edition • PvP Client
               </span>
               <h1>
                 Transforme seu <span className="grad">PvP</span> em <span className="grad">vitória.</span>
@@ -450,7 +450,7 @@ export default function Home() {
                   <DiscordIcon /> Comprar no Discord
                 </a>
                 <p className="price-secure">
-                  <ShieldIcon size={14} /> Pagamento seguro · Entrega automática · Suporte incluso
+                  <ShieldIcon size={14} /> Pagamento seguro • Entrega automática • Suporte incluso
                 </p>
               </div>
 
@@ -458,7 +458,7 @@ export default function Home() {
                 <span className="kicker">Sem complicação</span>
                 <h3>Tudo pronto para você começar a jogar</h3>
                 <p>
-                  O Aryes Bot cuidou de cada etapa para que você não perca tempo: pagamento
+                  O Aryes Bot cuida de cada etapa para que você não perca tempo: pagamento
                   confirmado, licença entregue e acesso liberado no mesmo instante.
                 </p>
                 <ul className="side-list">
